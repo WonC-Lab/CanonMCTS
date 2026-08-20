@@ -1,0 +1,329 @@
+{
+    "metadata": {
+        "seeds": [
+            42,
+            123,
+            456,
+            789,
+            2024
+        ],
+        "board_size": 13,
+        "mcts_sims": 15,
+        "epochs": 15,
+        "device": "cuda"
+    },
+    "models": {
+        "CanonMCTS_Heuristic": {
+            "per_seed": [
+                {
+                    "seed": 42,
+                    "train_time_sec": 206.96638999995776,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 91.15517374950286,
+                    "latency_median_ms": 87.99114997964352,
+                    "latency_p95_ms": 121.92150500195567,
+                    "policy_equiv_error": 9.313225746154785e-09,
+                    "backbone_evals_per_decision": 1
+                },
+                {
+                    "seed": 123,
+                    "train_time_sec": 204.8179282999481,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 89.16319750082039,
+                    "latency_median_ms": 92.58840000256896,
+                    "latency_p95_ms": 134.4955799577292,
+                    "policy_equiv_error": 1.5366822481155396e-08,
+                    "backbone_evals_per_decision": 1
+                },
+                {
+                    "seed": 456,
+                    "train_time_sec": 211.84052310005063,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 95.20593787470716,
+                    "latency_median_ms": 95.27340001659468,
+                    "latency_p95_ms": 123.67709497339091,
+                    "policy_equiv_error": 2.7241185307502747e-08,
+                    "backbone_evals_per_decision": 1
+                },
+                {
+                    "seed": 789,
+                    "train_time_sec": 214.2184346000431,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 63.51382999928319,
+                    "latency_median_ms": 59.95814999914728,
+                    "latency_p95_ms": 91.15779501444194,
+                    "policy_equiv_error": 1.7229467630386353e-08,
+                    "backbone_evals_per_decision": 1
+                },
+                {
+                    "seed": 2024,
+                    "train_time_sec": 128.24497729999712,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 57.71395662573923,
+                    "latency_median_ms": 56.84800000744872,
+                    "latency_p95_ms": 73.86345001577865,
+                    "policy_equiv_error": 1.7695128917694092e-08,
+                    "backbone_evals_per_decision": 1
+                }
+            ],
+            "success_rate_mean": 0.0,
+            "success_rate_std": 0.0,
+            "spl_mean": 0.0,
+            "spl_std": 0.0,
+            "latency_mean_ms": 79.35041915001057,
+            "latency_median_ms": 87.99114997964352,
+            "latency_p95_ms": 109.02308499265928,
+            "policy_equiv_error_mean": 1.7369166016578673e-08,
+            "backbone_evals_per_decision": 1
+        },
+        "CanonMCTS (No Heuristic)": {
+            "per_seed": [
+                {
+                    "seed": 42,
+                    "train_time_sec": 145.84384940000018,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 50.37022600023192,
+                    "latency_median_ms": 48.8078499911353,
+                    "latency_p95_ms": 67.95530498493461,
+                    "policy_equiv_error": 1.3737007975578308e-08,
+                    "backbone_evals_per_decision": 1
+                },
+                {
+                    "seed": 123,
+                    "train_time_sec": 140.97382369998377,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 58.089227749733254,
+                    "latency_median_ms": 57.232199993450195,
+                    "latency_p95_ms": 71.58368999953382,
+                    "policy_equiv_error": 4.0279701352119446e-08,
+                    "backbone_evals_per_decision": 1
+                },
+                {
+                    "seed": 456,
+                    "train_time_sec": 137.6080956000369,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 49.38081437328947,
+                    "latency_median_ms": 47.97020001569763,
+                    "latency_p95_ms": 63.64719499251805,
+                    "policy_equiv_error": 1.4435499906539917e-08,
+                    "backbone_evals_per_decision": 1
+                },
+                {
+                    "seed": 789,
+                    "train_time_sec": 145.6202151000034,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 59.76999875128968,
+                    "latency_median_ms": 59.59029999212362,
+                    "latency_p95_ms": 74.11770501348654,
+                    "policy_equiv_error": 3.073364496231079e-08,
+                    "backbone_evals_per_decision": 1
+                },
+                {
+                    "seed": 2024,
+                    "train_time_sec": 142.66828839998925,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 56.00615987474157,
+                    "latency_median_ms": 54.897299996810034,
+                    "latency_p95_ms": 73.40082000009716,
+                    "policy_equiv_error": 6.05359673500061e-09,
+                    "backbone_evals_per_decision": 1
+                }
+            ],
+            "success_rate_mean": 0.0,
+            "success_rate_std": 0.0,
+            "spl_mean": 0.0,
+            "spl_std": 0.0,
+            "latency_mean_ms": 54.72328534985718,
+            "latency_median_ms": 54.897299996810034,
+            "latency_p95_ms": 70.14094299811404,
+            "policy_equiv_error_mean": 2.1047890186309816e-08,
+            "backbone_evals_per_decision": 1
+        },
+        "GFA_MCTS (8-views)": {
+            "per_seed": [
+                {
+                    "seed": 42,
+                    "train_time_sec": 216.3850364999962,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 88.9936602509988,
+                    "latency_median_ms": 88.38589998777024,
+                    "latency_p95_ms": 107.56449502950998,
+                    "policy_equiv_error": 0.0092055294662714,
+                    "backbone_evals_per_decision": 8
+                },
+                {
+                    "seed": 123,
+                    "train_time_sec": 208.80016869999235,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 91.23344275023555,
+                    "latency_median_ms": 89.76074997917749,
+                    "latency_p95_ms": 120.73214499687309,
+                    "policy_equiv_error": 0.0036347731947898865,
+                    "backbone_evals_per_decision": 8
+                },
+                {
+                    "seed": 456,
+                    "train_time_sec": 219.98651280003833,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 96.00443787530821,
+                    "latency_median_ms": 93.71965000173077,
+                    "latency_p95_ms": 125.71106502437033,
+                    "policy_equiv_error": 0.007092315703630447,
+                    "backbone_evals_per_decision": 8
+                },
+                {
+                    "seed": 789,
+                    "train_time_sec": 222.3575038999552,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 82.46932325026137,
+                    "latency_median_ms": 78.70209999964572,
+                    "latency_p95_ms": 114.31336000678128,
+                    "policy_equiv_error": 0.004201803356409073,
+                    "backbone_evals_per_decision": 8
+                },
+                {
+                    "seed": 2024,
+                    "train_time_sec": 282.38648779998766,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 185.91500362519582,
+                    "latency_median_ms": 167.93689999030903,
+                    "latency_p95_ms": 293.4138299897312,
+                    "policy_equiv_error": 0.008662961423397064,
+                    "backbone_evals_per_decision": 8
+                }
+            ],
+            "success_rate_mean": 0.0,
+            "success_rate_std": 0.0,
+            "spl_mean": 0.0,
+            "spl_std": 0.0,
+            "latency_mean_ms": 108.92317355039995,
+            "latency_median_ms": 89.76074997917749,
+            "latency_p95_ms": 152.34697900945318,
+            "policy_equiv_error_mean": 0.006559476628899575,
+            "backbone_evals_per_decision": 8
+        },
+        "Standard_CNN_MCTS": {
+            "per_seed": [
+                {
+                    "seed": 42,
+                    "train_time_sec": 5264.798352300015,
+                    "success_rate": 100.0,
+                    "spl": 0.5217391304347827,
+                    "mean_steps": 23.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 32.26426478282994,
+                    "latency_median_ms": 29.95359999476932,
+                    "latency_p95_ms": 47.908424987690516,
+                    "policy_equiv_error": 0.08532136678695679,
+                    "backbone_evals_per_decision": 1
+                },
+                {
+                    "seed": 123,
+                    "train_time_sec": 54.035448600014206,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 21.948700000648387,
+                    "latency_median_ms": 21.458800008986145,
+                    "latency_p95_ms": 23.884235025616363,
+                    "policy_equiv_error": 0.10972877591848373,
+                    "backbone_evals_per_decision": 1
+                },
+                {
+                    "seed": 456,
+                    "train_time_sec": 52.956427600001916,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 22.14388275089732,
+                    "latency_median_ms": 21.579899999778718,
+                    "latency_p95_ms": 24.745475003146566,
+                    "policy_equiv_error": 0.06513354182243347,
+                    "backbone_evals_per_decision": 1
+                },
+                {
+                    "seed": 789,
+                    "train_time_sec": 53.70130290003726,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 21.727597249191604,
+                    "latency_median_ms": 21.303749963408336,
+                    "latency_p95_ms": 23.426735011162233,
+                    "policy_equiv_error": 0.1508827805519104,
+                    "backbone_evals_per_decision": 1
+                },
+                {
+                    "seed": 2024,
+                    "train_time_sec": 52.09671930002514,
+                    "success_rate": 0.0,
+                    "spl": 0.0,
+                    "mean_steps": 40.0,
+                    "collisions_rate": 0.0,
+                    "latency_mean_ms": 21.802392376339412,
+                    "latency_median_ms": 21.297500003129244,
+                    "latency_p95_ms": 24.123505019815635,
+                    "policy_equiv_error": 0.09675730764865875,
+                    "backbone_evals_per_decision": 1
+                }
+            ],
+            "success_rate_mean": 20.0,
+            "success_rate_std": 40.0,
+            "spl_mean": 0.10434782608695654,
+            "spl_std": 0.2086956521739131,
+            "latency_mean_ms": 23.97736743198133,
+            "latency_median_ms": 21.458800008986145,
+            "latency_p95_ms": 28.817675009486265,
+            "policy_equiv_error_mean": 0.10156475454568863,
+            "backbone_evals_per_decision": 1
+        }
+    }
+}

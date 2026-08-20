@@ -1,0 +1,46 @@
+{
+    "B_1": {
+        "gfa_evaluations_per_state": 8,
+        "canon_evaluations_per_state": 1,
+        "gfa_latency_mean_ms": 6.1956179910339415,
+        "gfa_latency_median_ms": 6.064900022465736,
+        "gfa_latency_p95_ms": 7.852210008422844,
+        "canon_latency_mean_ms": 4.953965995227918,
+        "canon_latency_median_ms": 4.833200015127659,
+        "canon_latency_p95_ms": 6.5774650080129495,
+        "speedup_ratio": 1.2506379730910726
+    },
+    "B_8": {
+        "gfa_evaluations_per_state": 8,
+        "canon_evaluations_per_state": 1,
+        "gfa_latency_mean_ms": 6.446882999734953,
+        "gfa_latency_median_ms": 6.313000019872561,
+        "gfa_latency_p95_ms": 8.583059973898344,
+        "canon_latency_mean_ms": 10.761514996411279,
+        "canon_latency_median_ms": 10.858749970793724,
+        "canon_latency_p95_ms": 12.863694998668507,
+        "speedup_ratio": 0.5990683469646089
+    },
+    "B_32": {
+        "gfa_evaluations_per_state": 8,
+        "canon_evaluations_per_state": 1,
+        "gfa_latency_mean_ms": 6.056347998674028,
+        "gfa_latency_median_ms": 6.06355001218617,
+        "gfa_latency_p95_ms": 7.35969999223016,
+        "canon_latency_mean_ms": 29.6833749988582,
+        "canon_latency_median_ms": 29.69085000222549,
+        "canon_latency_p95_ms": 35.04625000641681,
+        "speedup_ratio": 0.20403165067675058
+    },
+    "B_128": {
+        "gfa_evaluations_per_state": 8,
+        "canon_evaluations_per_state": 1,
+        "gfa_latency_mean_ms": 8.050473998882808,
+        "gfa_latency_median_ms": 6.627450027735904,
+        "gfa_latency_p95_ms": 13.980949981487349,
+        "canon_latency_mean_ms": 100.68821599765215,
+        "canon_latency_median_ms": 103.10749997734092,
+        "canon_latency_p95_ms": 131.4832999749342,
+        "speedup_ratio": 0.07995448046343903
+    }
+}
