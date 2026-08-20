@@ -96,7 +96,8 @@ def run_definitive_10seed_benchmark():
             t_train = time.perf_counter() - t0
             
             # Unseen map evaluation
-            eval_metrics = evaluate_model_on_maps(model, env, num_eval_episodes=20, num_mcts_sims=MCTS_SIMS, device=device)
+            eval_alpha = 0.2 if alpha_start > 0 else 0.0
+            eval_metrics = evaluate_model_on_maps(model, env, num_eval_episodes=20, num_mcts_sims=MCTS_SIMS, alpha_heuristic=eval_alpha, device=device)
             equiv_metrics = measure_network_equivariance(model, test_batch, device=device)
             
             record = {

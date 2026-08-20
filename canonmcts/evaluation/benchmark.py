@@ -23,7 +23,7 @@ def compute_shortest_path_length(env, start_pos, goal_pos, obstacles):
                 queue.append(((nr, nc), d + 1))
     return 1 # fallback
 
-def evaluate_model_on_maps(model, env, num_eval_episodes=25, num_mcts_sims=15, max_steps=40, device="cpu"):
+def evaluate_model_on_maps(model, env, num_eval_episodes=25, num_mcts_sims=15, alpha_heuristic=0.0, max_steps=40, device="cpu"):
     """
     Evaluates policy in environment using MCTS greedy selection (temperature=0).
     Computes:
@@ -37,7 +37,7 @@ def evaluate_model_on_maps(model, env, num_eval_episodes=25, num_mcts_sims=15, m
         model=model,
         c_puct=1.5,
         num_simulations=num_mcts_sims,
-        alpha_heuristic=0.0,
+        alpha_heuristic=alpha_heuristic,
         device=device
     )
     
