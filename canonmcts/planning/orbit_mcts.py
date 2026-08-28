@@ -3,9 +3,70 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 
-from ..groups.d4 import NUM_ACTIONS
+from ..groups.d4 import (
+    NUM_ACTIONS,
+    ACTION_PERM,
+    canonicalize_state,
+    get_stabilizer_action_orbits
+)
 from ..safety.feasibility import apply_feasibility_shield
 from .heuristic_prior import GeometricHeuristicPrior
+
+
+def aggregate_orbit_priors(priors_canonical, stabilizer):
+    """
+    Computes orbit prior mass Pbar(c, O) = sum_{a in O} P(a | c).
+    Returns:
+        orbit_priors: dict mapping orbit_idx -> prior mass float
+        orbits: list of action lists
+        action_to_orbit: dict mapping action -> orbit_idx
+    """
+    orbits, action_to_orbit = get_stabilizer_action_orbits(stabilizer)
+    orbit_priors = {}
+    for o_idx, orb in enumerate(orbits):
+        orbit_priors[o_idx] = float(sum(priors_canonical[a] for a in orb))
+    return orbit_priors, orbits, action_to_orbit
+
+
+def lift_orbit_visits_to_canonical_actions(orbit_counts, orbits, temperature=1.0):
+    """
+    Lifts orbit-level visit counts Nbar(c, O) to canonical action distribution:
+        pihat_c(a) = pibar_N(O_c(a) | c) / |O_c(a)|
+    """
+    num_orbits = len(orbits)
+    if temperature <= 1e-4:
+        best_o = int(np.argmax(orbit_counts))
+        pi_c = np.zeros(NUM_ACTIONS, dtype=np.float32)
+        for a in orbits[best_o]:
+            pi_c[a] = 1.0 / len(orbits[best_o])
+        return pi_c
+
+    orbit_counts_temp = np.array(orbit_counts, dtype=np.float32) ** (1.0 / max(temperature, 1e-4))
+    sum_temp = np.sum(orbit_counts_temp)
+    if sum_temp > 1e-8:
+        pibar = orbit_counts_temp / sum_temp
+    else:
+        pibar = np.ones(num_orbits, dtype=np.float32) / num_orbits
+
+    pi_c = np.zeros(NUM_ACTIONS, dtype=np.float32)
+    for o_idx, orb in enumerate(orbits):
+        prob_per_action = pibar[o_idx] / len(orb)
+        for a in orb:
+            pi_c[a] = prob_per_action
+    return pi_c
+
+
+def lift_canonical_distribution_to_state(pi_c, kappa):
+    """
+    Lifts canonical action distribution pihat_c to original state orientation:
+        pihat_s(a) = pihat_c(rho_A(kappa) * a)
+    """
+    pi_s = np.zeros(NUM_ACTIONS, dtype=np.float32)
+    for a in range(NUM_ACTIONS):
+        act_c = ACTION_PERM[kappa, a]
+        pi_s[a] = pi_c[act_c]
+    return pi_s
+
 
 class MCTSNode:
     """
@@ -38,7 +99,7 @@ class MCTSNode:
 class OrbitCanonicalMCTS:
     """
     Orbit-Canonical MCTS (OC-MCTS) with Stabilizer-Aware Neural Evaluator,
-    Feasibility Shield, and Curriculum Geometric Prior.
+    Orbit-Level PUCT Planning, Feasibility Shield, and Curriculum Geometric Prior.
     """
     def __init__(self, model, c_puct=1.5, num_simulations=15, alpha_heuristic=0.0, device="cpu"):
         self.model = model
@@ -47,6 +108,8 @@ class OrbitCanonicalMCTS:
         self.alpha_heuristic = alpha_heuristic
         self.device = device
         self.heuristic_calculator = GeometricHeuristicPrior(temperature=1.0)
+        self.last_expanded_nodes = 0
+        self.last_neural_evals = 0
 
     def search(self, root_state, env, temperature=1.0):
         """
@@ -55,6 +118,8 @@ class OrbitCanonicalMCTS:
             visit_distribution: np.ndarray of shape (8,) summing to 1.0.
         """
         root = MCTSNode(state=root_state)
+        self.last_expanded_nodes = 1
+        self.last_neural_evals = 1
         
         # Initial expansion of root
         safe_actions = env.get_safe_actions(root_state)
@@ -104,8 +169,10 @@ class OrbitCanonicalMCTS:
                 priors, leaf_value = self.evaluate_state(state, env)
                 safe_acts = env.get_safe_actions(state)
                 leaf_node.expand(safe_acts, priors)
+                self.last_expanded_nodes += 1
+                self.last_neural_evals += 1
                 
-            # 3. Backpropagation (single-agent running mean)
+            # 3. Backpropagation (running mean value)
             v = leaf_value
             for nd in reversed(search_path):
                 nd.visit_count += 1
@@ -122,7 +189,7 @@ class OrbitCanonicalMCTS:
             target[best_a] = 1.0
             return target
         else:
-            counts_temp = counts ** (1.0 / temperature)
+            counts_temp = counts ** (1.0 / max(temperature, 1e-4))
             s = np.sum(counts_temp)
             if s > 1e-8:
                 return counts_temp / s
@@ -151,3 +218,4 @@ class OrbitCanonicalMCTS:
             shielded_probs, state, env, alpha=self.alpha_heuristic
         )
         return mixed_probs, v
+

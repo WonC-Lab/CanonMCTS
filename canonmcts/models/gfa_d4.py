@@ -51,11 +51,10 @@ class GFAD4Net(nn.Module):
         z_views = z_all.view(8, B, 8)
         v_views = v_all.view(8, B, 1)
         
-        # Average over G with inverse action permutations
+        # Average over G with inverse action permutations rho_A(g)^-1
         z_avg = torch.zeros(B, 8, device=x.device, dtype=x.dtype)
         for g in range(8):
-            g_inv = int(self.d4_inv[g].item())
-            perm = self.action_perm[g_inv]
+            perm = self.action_perm[g]
             z_avg = z_avg + z_views[g][:, perm]
         z_avg = z_avg / 8.0
         

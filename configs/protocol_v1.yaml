@@ -1,0 +1,61 @@
+# =============================================================================
+# Protocol-v1: Single Source of Truth for CanonMCTS Experiments
+# =============================================================================
+
+experiment:
+  name: "canonmcts_benchmark_protocol_v1"
+  version: "1.0.0"
+  pilot_seeds: [0, 1, 2]
+  publication_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  device: "cpu"
+
+environment:
+  default_size: 13
+  scaling_sizes: [21, 51]
+  num_obstacles: 12 # for 13x13
+  action_space_dim: 8
+  max_horizon: 40
+  reward:
+    goal: 1.0
+    collision: -1.0
+    step: -0.05
+  discount_gamma: 0.95
+  train_map_seeds: [1, 1000]
+  val_map_seeds: [1001, 1100]
+  test_map_seeds: [2001, 2050]
+  num_eval_maps: 50
+
+network:
+  in_channels: 3
+  num_filters: 24
+  num_blocks: 3
+  spatial_dim: 384
+  head_hidden_dim: 96
+  policy_outputs: 8
+  value_outputs: 1
+
+training:
+  num_episodes: 250
+  max_environment_steps: 10000
+  batch_size: 64
+  replay_buffer_capacity: 10000
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  grad_clip_norm: 1.0
+  loss:
+    lambda_v: 0.5
+    lambda_ent: 0.01
+  curriculum:
+    alpha_0: 1.0
+    decay_rate: 0.98
+    alpha_min: 0.0
+
+planning:
+  num_simulations: 15
+  c_puct: 1.5
+  train_temperature: 1.0
+  eval_temperature: 0.0
+
+benchmark:
+  latency_warmup: 50
+  latency_repetitions: 200

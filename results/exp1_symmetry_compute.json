@@ -1,0 +1,41 @@
+[
+    {
+        "method": "Standard CNN",
+        "trainable_params": 107049,
+        "backbone_inputs_per_state": 1,
+        "mean_policy_equiv_error": 0.037295907735824585,
+        "max_policy_equiv_error": 0.05718833953142166,
+        "mean_value_invar_error": 0.003703469643369317,
+        "max_value_invar_error": 0.0094270259141922,
+        "median_latency_ms": 0.7046000009722775,
+        "p95_latency_ms": 0.9888450027574435,
+        "mean_latency_ms": 0.7483560000582656,
+        "std_latency_ms": 0.1284748433708547
+    },
+    {
+        "method": "GFA (8-View Baseline)",
+        "trainable_params": 107049,
+        "backbone_inputs_per_state": 8,
+        "mean_policy_equiv_error": 2.2705643587528357e-08,
+        "max_policy_equiv_error": 1.4156103134155273e-07,
+        "mean_value_invar_error": 2.4400650389111433e-09,
+        "max_value_invar_error": 1.4901161193847656e-08,
+        "median_latency_ms": 2.1664000014425255,
+        "p95_latency_ms": 2.879415001007146,
+        "mean_latency_ms": 2.213871499952802,
+        "std_latency_ms": 0.3623500737633355
+    },
+    {
+        "method": "CanonNet (Ours)",
+        "trainable_params": 107049,
+        "backbone_inputs_per_state": 1,
+        "mean_policy_equiv_error": 2.579763602739149e-08,
+        "max_policy_equiv_error": 2.1606683731079102e-07,
+        "mean_value_invar_error": 0.0,
+        "max_value_invar_error": 0.0,
+        "median_latency_ms": 1.1023500010196585,
+        "p95_latency_ms": 1.4991399990321952,
+        "mean_latency_ms": 1.1600924998128903,
+        "std_latency_ms": 0.17758439285754452
+    }
+]

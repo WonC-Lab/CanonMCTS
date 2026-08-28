@@ -9,8 +9,8 @@ class GeometricHeuristicPrior:
     Preserves exact D4-equivariance because Euclidean distance is invariant under D4:
         d(g*x, g*y) = d(x, y) ==> P_H(g*a | g*s) = P_H(a | s).
     """
-    def __init__(self, temperature=1.0):
-        self.temperature = temperature
+    def __init__(self, temperature=1.0, tau=None):
+        self.temperature = tau if tau is not None else temperature
 
     def compute_prior(self, state, env):
         agent_pos, obstacles, goal_pos, size = state
@@ -40,3 +40,6 @@ class GeometricHeuristicPrior:
         p_h = self.compute_prior(state, env)
         mixed = (1.0 - alpha) * neural_policy + alpha * p_h
         return mixed / np.sum(mixed)
+
+# Alias for curriculum terminology
+GeometricCurriculumPrior = GeometricHeuristicPrior

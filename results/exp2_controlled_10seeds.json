@@ -1,0 +1,2102 @@
+[
+    {
+        "method": "cnn_mcts",
+        "seed": 0,
+        "total_env_steps": 2925,
+        "final_success_rate": 100.0,
+        "final_spl": 0.631578947368421,
+        "auc_success": 36.324786324786324,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 43875,
+        "median_latency_ms": 15.419800000017858,
+        "p95_latency_ms": 18.737165002130492,
+        "wall_clock_sec": 91.60685490000105,
+        "curve_steps": [
+            800,
+            1544,
+            2241,
+            2925
+        ],
+        "curve_success": [
+            0.0,
+            100.0,
+            0.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.5714285714285714,
+            0.0,
+            0.631578947368421
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 1544
+    },
+    {
+        "method": "cnn_mcts",
+        "seed": 1,
+        "total_env_steps": 2949,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 48.45710410308579,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 44235,
+        "median_latency_ms": 15.833150000617024,
+        "p95_latency_ms": 19.061164999766333,
+        "wall_clock_sec": 89.63160330000028,
+        "curve_steps": [
+            800,
+            1587,
+            2296,
+            2949
+        ],
+        "curve_success": [
+            0.0,
+            100.0,
+            100.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.5714285714285714,
+            0.5999999999999999,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 1587
+    },
+    {
+        "method": "cnn_mcts",
+        "seed": 2,
+        "total_env_steps": 2904,
+        "final_success_rate": 100.0,
+        "final_spl": 0.9230769230769231,
+        "auc_success": 58.867079889807165,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 43560,
+        "median_latency_ms": 15.988299999662559,
+        "p95_latency_ms": 18.86005499800376,
+        "wall_clock_sec": 75.8271163999998,
+        "curve_steps": [
+            800,
+            1589,
+            2288,
+            2904
+        ],
+        "curve_success": [
+            0.0,
+            100.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.5999999999999999,
+            0.9230769230769231,
+            0.9230769230769231
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 1589
+    },
+    {
+        "method": "cnn_mcts",
+        "seed": 3,
+        "total_env_steps": 3104,
+        "final_success_rate": 100.0,
+        "final_spl": 0.5454545454545453,
+        "auc_success": 61.38853092783505,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 46560,
+        "median_latency_ms": 15.630999998393236,
+        "p95_latency_ms": 19.066030000249157,
+        "wall_clock_sec": 84.41598019999947,
+        "curve_steps": [
+            800,
+            1597,
+            2361,
+            3104
+        ],
+        "curve_success": [
+            0.0,
+            100.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.5714285714285714,
+            0.5999999999999999,
+            0.5454545454545453
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 1597
+    },
+    {
+        "method": "cnn_mcts",
+        "seed": 4,
+        "total_env_steps": 3172,
+        "final_success_rate": 100.0,
+        "final_spl": 0.5454545454545453,
+        "auc_success": 37.200504413619164,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 47580,
+        "median_latency_ms": 16.11640000191983,
+        "p95_latency_ms": 19.198294999659993,
+        "wall_clock_sec": 95.11483619999854,
+        "curve_steps": [
+            800,
+            1600,
+            2384,
+            3172
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.5714285714285714,
+            0.5454545454545453
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 2384
+    },
+    {
+        "method": "cnn_mcts",
+        "seed": 5,
+        "total_env_steps": 3051,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 61.84857423795477,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 45765,
+        "median_latency_ms": 16.034500002206187,
+        "p95_latency_ms": 18.997945001683547,
+        "wall_clock_sec": 86.20836159999817,
+        "curve_steps": [
+            800,
+            1582,
+            2323,
+            3051
+        ],
+        "curve_success": [
+            100.0,
+            100.0,
+            100.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.5217391304347827,
+            0.5714285714285714,
+            0.5454545454545453,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 800
+    },
+    {
+        "method": "cnn_mcts",
+        "seed": 6,
+        "total_env_steps": 3194,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 47910,
+        "median_latency_ms": 16.167800000403076,
+        "p95_latency_ms": 19.317100002990628,
+        "wall_clock_sec": 108.49416349999956,
+        "curve_steps": [
+            800,
+            1594,
+            2394,
+            3194
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "cnn_mcts",
+        "seed": 7,
+        "total_env_steps": 2870,
+        "final_success_rate": 100.0,
+        "final_spl": 0.6000000000000001,
+        "auc_success": 72.12543554006969,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 43050,
+        "median_latency_ms": 16.02469999852474,
+        "p95_latency_ms": 19.207560000540976,
+        "wall_clock_sec": 74.87311820000104,
+        "curve_steps": [
+            800,
+            1573,
+            2268,
+            2870
+        ],
+        "curve_success": [
+            100.0,
+            100.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.5714285714285714,
+            0.5714285714285714,
+            0.5714285714285714,
+            0.5999999999999999
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 800
+    },
+    {
+        "method": "cnn_mcts",
+        "seed": 8,
+        "total_env_steps": 3011,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 48.837595483228164,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 45165,
+        "median_latency_ms": 16.02045000072394,
+        "p95_latency_ms": 19.392799998240662,
+        "wall_clock_sec": 90.19693560000087,
+        "curve_steps": [
+            800,
+            1595,
+            2325,
+            3011
+        ],
+        "curve_success": [
+            0.0,
+            100.0,
+            100.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.5714285714285714,
+            0.631578947368421,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 1595
+    },
+    {
+        "method": "cnn_mcts",
+        "seed": 9,
+        "total_env_steps": 2881,
+        "final_success_rate": 100.0,
+        "final_spl": 0.6666666666666669,
+        "auc_success": 72.2318639361333,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 43215,
+        "median_latency_ms": 15.719249999165186,
+        "p95_latency_ms": 19.036429997140658,
+        "wall_clock_sec": 72.83704290000242,
+        "curve_steps": [
+            800,
+            1542,
+            2222,
+            2881
+        ],
+        "curve_success": [
+            100.0,
+            100.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.5714285714285714,
+            0.5714285714285714,
+            0.6666666666666665,
+            0.6666666666666665
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 800
+    },
+    {
+        "method": "gfa_mcts",
+        "seed": 0,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 384000,
+        "median_latency_ms": 37.857749999602675,
+        "p95_latency_ms": 45.157045000451035,
+        "wall_clock_sec": 256.0856537999971,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "gfa_mcts",
+        "seed": 1,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 384000,
+        "median_latency_ms": 36.94904999974824,
+        "p95_latency_ms": 44.51006499948562,
+        "wall_clock_sec": 259.1208301000006,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "gfa_mcts",
+        "seed": 2,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 384000,
+        "median_latency_ms": 66.85319999996864,
+        "p95_latency_ms": 98.61328499864611,
+        "wall_clock_sec": 272.95858339999904,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "gfa_mcts",
+        "seed": 3,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 384000,
+        "median_latency_ms": 39.87569999844709,
+        "p95_latency_ms": 48.866495001311705,
+        "wall_clock_sec": 342.1582675999998,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "gfa_mcts",
+        "seed": 4,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 384000,
+        "median_latency_ms": 40.96429999844986,
+        "p95_latency_ms": 49.97526999923139,
+        "wall_clock_sec": 287.35914670000057,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "gfa_mcts",
+        "seed": 5,
+        "total_env_steps": 3194,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 383280,
+        "median_latency_ms": 40.18010000072536,
+        "p95_latency_ms": 49.80850999891118,
+        "wall_clock_sec": 276.81764300000214,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3194
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "gfa_mcts",
+        "seed": 6,
+        "total_env_steps": 3198,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 383760,
+        "median_latency_ms": 40.87405000063882,
+        "p95_latency_ms": 51.19574999935139,
+        "wall_clock_sec": 280.4677586999969,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3198
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "gfa_mcts",
+        "seed": 7,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 384000,
+        "median_latency_ms": 40.51495000021532,
+        "p95_latency_ms": 51.35525500008953,
+        "wall_clock_sec": 282.62150880000263,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "gfa_mcts",
+        "seed": 8,
+        "total_env_steps": 3190,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 382800,
+        "median_latency_ms": 40.39799999918614,
+        "p95_latency_ms": 49.20855000000301,
+        "wall_clock_sec": 279.6394118999997,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3190
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "gfa_mcts",
+        "seed": 9,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 384000,
+        "median_latency_ms": 40.09484999915003,
+        "p95_latency_ms": 49.4679850015018,
+        "wall_clock_sec": 278.14844040000025,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "oc_mcts",
+        "seed": 0,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 48000,
+        "median_latency_ms": 24.773249999270774,
+        "p95_latency_ms": 29.812309999397257,
+        "wall_clock_sec": 165.13569970000026,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "oc_mcts",
+        "seed": 1,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 48000,
+        "median_latency_ms": 24.27460000035353,
+        "p95_latency_ms": 29.627649998656125,
+        "wall_clock_sec": 164.8655418999988,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "oc_mcts",
+        "seed": 2,
+        "total_env_steps": 3191,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 47865,
+        "median_latency_ms": 24.359249999179156,
+        "p95_latency_ms": 29.4589499997528,
+        "wall_clock_sec": 164.60107819999757,
+        "curve_steps": [
+            800,
+            1600,
+            2391,
+            3191
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "oc_mcts",
+        "seed": 3,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 48000,
+        "median_latency_ms": 24.971849999928963,
+        "p95_latency_ms": 29.993040000408655,
+        "wall_clock_sec": 164.09862120000253,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "oc_mcts",
+        "seed": 4,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 48000,
+        "median_latency_ms": 24.34145000188437,
+        "p95_latency_ms": 30.51866499990865,
+        "wall_clock_sec": 165.39494370000102,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "oc_mcts",
+        "seed": 5,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 48000,
+        "median_latency_ms": 23.609350000697304,
+        "p95_latency_ms": 29.823350002698135,
+        "wall_clock_sec": 164.74211379999906,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "oc_mcts",
+        "seed": 6,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 48000,
+        "median_latency_ms": 21.83474999947066,
+        "p95_latency_ms": 27.85759499820415,
+        "wall_clock_sec": 149.54470389999915,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "oc_mcts",
+        "seed": 7,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 48000,
+        "median_latency_ms": 21.78354999887233,
+        "p95_latency_ms": 26.398980001249583,
+        "wall_clock_sec": 148.83172619999823,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "oc_mcts",
+        "seed": 8,
+        "total_env_steps": 3200,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 48000,
+        "median_latency_ms": 22.460649999629823,
+        "p95_latency_ms": 29.04888000084611,
+        "wall_clock_sec": 149.9080709000009,
+        "curve_steps": [
+            800,
+            1600,
+            2400,
+            3200
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "oc_mcts",
+        "seed": 9,
+        "total_env_steps": 3186,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 47790,
+        "median_latency_ms": 22.273950000453624,
+        "p95_latency_ms": 28.827940001610838,
+        "wall_clock_sec": 150.90956700000243,
+        "curve_steps": [
+            800,
+            1586,
+            2386,
+            3186
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 3201
+    },
+    {
+        "method": "cnn_mcts_h",
+        "seed": 0,
+        "total_env_steps": 2219,
+        "final_success_rate": 100.0,
+        "final_spl": 1.0,
+        "steps_to_80": 1232,
+        "auc_success": 59.62145110410095,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "total_backbone_evals": 33285,
+        "median_latency_ms": 15.93009999851347,
+        "p95_latency_ms": 21.370650000244495,
+        "wall_clock_sec": 74.24349889999576,
+        "curve_steps": [
+            560,
+            1232,
+            1803,
+            2219
+        ],
+        "curve_success": [
+            0.0,
+            100.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.5217391304347827,
+            0.5714285714285714,
+            1.0
+        ]
+    },
+    {
+        "method": "cnn_mcts_h",
+        "seed": 1,
+        "total_env_steps": 1899,
+        "final_success_rate": 100.0,
+        "final_spl": 0.631578947368421,
+        "steps_to_80": 462,
+        "auc_success": 75.67140600315956,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "total_backbone_evals": 28485,
+        "median_latency_ms": 24.850150002748705,
+        "p95_latency_ms": 26.366544999109465,
+        "wall_clock_sec": 93.82205529999919,
+        "curve_steps": [
+            462,
+            977,
+            1480,
+            1899
+        ],
+        "curve_success": [
+            100.0,
+            100.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.5714285714285714,
+            0.5714285714285714,
+            0.631578947368421,
+            0.631578947368421
+        ]
+    },
+    {
+        "method": "cnn_mcts_h",
+        "seed": 2,
+        "total_env_steps": 1896,
+        "final_success_rate": 100.0,
+        "final_spl": 0.6000000000000001,
+        "steps_to_80": 515,
+        "auc_success": 72.83755274261604,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "total_backbone_evals": 28440,
+        "median_latency_ms": 17.405250000592787,
+        "p95_latency_ms": 27.495085006012214,
+        "wall_clock_sec": 75.3703996999975,
+        "curve_steps": [
+            515,
+            1012,
+            1449,
+            1896
+        ],
+        "curve_success": [
+            100.0,
+            100.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.5999999999999999,
+            0.5999999999999999,
+            0.8571428571428571,
+            0.5999999999999999
+        ]
+    },
+    {
+        "method": "cnn_mcts_h",
+        "seed": 3,
+        "total_env_steps": 2232,
+        "final_success_rate": 100.0,
+        "final_spl": 0.5454545454545453,
+        "steps_to_80": 553,
+        "auc_success": 75.22401433691756,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "total_backbone_evals": 33480,
+        "median_latency_ms": 16.64829999936046,
+        "p95_latency_ms": 20.736825000858516,
+        "wall_clock_sec": 61.69514779999736,
+        "curve_steps": [
+            553,
+            1092,
+            1699,
+            2232
+        ],
+        "curve_success": [
+            100.0,
+            100.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.9230769230769231,
+            0.5714285714285714,
+            1.0,
+            0.5454545454545453
+        ]
+    },
+    {
+        "method": "cnn_mcts_h",
+        "seed": 4,
+        "total_env_steps": 2199,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "steps_to_80": 464,
+        "auc_success": 40.10914051841746,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "total_backbone_evals": 32985,
+        "median_latency_ms": 25.000549998367205,
+        "p95_latency_ms": 26.914755002144375,
+        "wall_clock_sec": 119.40183860000252,
+        "curve_steps": [
+            464,
+            1021,
+            1671,
+            2199
+        ],
+        "curve_success": [
+            100.0,
+            100.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.5454545454545453,
+            0.5454545454545453,
+            0.0,
+            0.0
+        ]
+    },
+    {
+        "method": "cnn_mcts_h",
+        "seed": 5,
+        "total_env_steps": 2316,
+        "final_success_rate": 100.0,
+        "final_spl": 0.8000000000000003,
+        "steps_to_80": 634,
+        "auc_success": 72.6252158894646,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "total_backbone_evals": 34740,
+        "median_latency_ms": 15.986850001354469,
+        "p95_latency_ms": 19.550789998538676,
+        "wall_clock_sec": 64.94405330000154,
+        "curve_steps": [
+            634,
+            1295,
+            1838,
+            2316
+        ],
+        "curve_success": [
+            100.0,
+            100.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.5714285714285714,
+            0.6666666666666665,
+            1.0,
+            0.8000000000000002
+        ]
+    },
+    {
+        "method": "cnn_mcts_h",
+        "seed": 6,
+        "total_env_steps": 1889,
+        "final_success_rate": 100.0,
+        "final_spl": 0.9230769230769231,
+        "steps_to_80": 447,
+        "auc_success": 76.33668607728957,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "total_backbone_evals": 28335,
+        "median_latency_ms": 15.99290000012843,
+        "p95_latency_ms": 20.06149500230094,
+        "wall_clock_sec": 56.47037200000341,
+        "curve_steps": [
+            447,
+            974,
+            1473,
+            1889
+        ],
+        "curve_success": [
+            100.0,
+            100.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.5454545454545453,
+            0.5454545454545453,
+            0.6666666666666665,
+            0.9230769230769231
+        ]
+    },
+    {
+        "method": "cnn_mcts_h",
+        "seed": 7,
+        "total_env_steps": 2293,
+        "final_success_rate": 100.0,
+        "final_spl": 0.631578947368421,
+        "steps_to_80": 536,
+        "auc_success": 76.62450937636284,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "total_backbone_evals": 34395,
+        "median_latency_ms": 16.26495000164141,
+        "p95_latency_ms": 19.606899999052985,
+        "wall_clock_sec": 67.59351530000276,
+        "curve_steps": [
+            536,
+            1192,
+            1838,
+            2293
+        ],
+        "curve_success": [
+            100.0,
+            100.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.5714285714285714,
+            0.5999999999999999,
+            0.631578947368421,
+            0.631578947368421
+        ]
+    },
+    {
+        "method": "cnn_mcts_h",
+        "seed": 8,
+        "total_env_steps": 2119,
+        "final_success_rate": 100.0,
+        "final_spl": 0.9230769230769231,
+        "steps_to_80": 515,
+        "auc_success": 75.69608305804624,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "total_backbone_evals": 31785,
+        "median_latency_ms": 16.503349997947225,
+        "p95_latency_ms": 19.564454998544534,
+        "wall_clock_sec": 64.34004230000573,
+        "curve_steps": [
+            515,
+            1164,
+            1700,
+            2119
+        ],
+        "curve_success": [
+            100.0,
+            100.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.75,
+            0.5714285714285714,
+            1.0,
+            0.9230769230769231
+        ]
+    },
+    {
+        "method": "cnn_mcts_h",
+        "seed": 9,
+        "total_env_steps": 2089,
+        "final_success_rate": 100.0,
+        "final_spl": 0.5454545454545453,
+        "steps_to_80": 476,
+        "auc_success": 25.059837242699857,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "total_backbone_evals": 31335,
+        "median_latency_ms": 25.649799998063827,
+        "p95_latency_ms": 31.52947999515163,
+        "wall_clock_sec": 89.62945199999376,
+        "curve_steps": [
+            476,
+            1047,
+            1613,
+            2089
+        ],
+        "curve_success": [
+            100.0,
+            0.0,
+            0.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.5454545454545453,
+            0.0,
+            0.0,
+            0.5454545454545453
+        ]
+    },
+    {
+        "method": "gfa_mcts_h",
+        "seed": 0,
+        "total_env_steps": 2498,
+        "final_success_rate": 100.0,
+        "final_spl": 0.75,
+        "steps_to_80": 1964,
+        "auc_success": 34.847878302642116,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "total_backbone_evals": 299760,
+        "median_latency_ms": 36.894750002829824,
+        "p95_latency_ms": 44.32815999934974,
+        "wall_clock_sec": 240.6439354999966,
+        "curve_steps": [
+            542,
+            1291,
+            1964,
+            2498
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.9230769230769231,
+            0.75
+        ]
+    },
+    {
+        "method": "gfa_mcts_h",
+        "seed": 1,
+        "total_env_steps": 2555,
+        "final_success_rate": 100.0,
+        "final_spl": 0.9230769230769231,
+        "steps_to_80": 1990,
+        "auc_success": 36.86888454011741,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "total_backbone_evals": 306600,
+        "median_latency_ms": 38.987250001810025,
+        "p95_latency_ms": 53.81642000102146,
+        "wall_clock_sec": 200.17937459999666,
+        "curve_steps": [
+            524,
+            1236,
+            1990,
+            2555
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.8571428571428571,
+            0.9230769230769231
+        ]
+    },
+    {
+        "method": "gfa_mcts_h",
+        "seed": 2,
+        "total_env_steps": 2779,
+        "final_success_rate": 100.0,
+        "final_spl": 0.631578947368421,
+        "steps_to_80": 2065,
+        "auc_success": 38.95286074127384,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "total_backbone_evals": 333480,
+        "median_latency_ms": 39.24344999904861,
+        "p95_latency_ms": 46.3538799995149,
+        "wall_clock_sec": 223.24843589999364,
+        "curve_steps": [
+            601,
+            1328,
+            2065,
+            2779
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.5454545454545453,
+            0.631578947368421
+        ]
+    },
+    {
+        "method": "gfa_mcts_h",
+        "seed": 3,
+        "total_env_steps": 2772,
+        "final_success_rate": 100.0,
+        "final_spl": 0.8000000000000003,
+        "steps_to_80": 2772,
+        "auc_success": 12.770562770562771,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "total_backbone_evals": 332640,
+        "median_latency_ms": 31.592349998391,
+        "p95_latency_ms": 38.36914500134298,
+        "wall_clock_sec": 226.4590704000002,
+        "curve_steps": [
+            503,
+            1290,
+            2064,
+            2772
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.8000000000000002
+        ]
+    },
+    {
+        "method": "gfa_mcts_h",
+        "seed": 4,
+        "total_env_steps": 2776,
+        "final_success_rate": 100.0,
+        "final_spl": 0.6666666666666669,
+        "steps_to_80": 2070,
+        "auc_success": 39.139048991354464,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "total_backbone_evals": 333120,
+        "median_latency_ms": 32.64104999470874,
+        "p95_latency_ms": 39.448589996027295,
+        "wall_clock_sec": 225.91160060000402,
+        "curve_steps": [
+            573,
+            1309,
+            2070,
+            2776
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.5714285714285714,
+            0.6666666666666665
+        ]
+    },
+    {
+        "method": "gfa_mcts_h",
+        "seed": 5,
+        "total_env_steps": 2472,
+        "final_success_rate": 100.0,
+        "final_spl": 0.9230769230769231,
+        "steps_to_80": 1911,
+        "auc_success": 36.36731391585761,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "total_backbone_evals": 296640,
+        "median_latency_ms": 51.509500000975095,
+        "p95_latency_ms": 55.1002399992285,
+        "wall_clock_sec": 211.41747000000032,
+        "curve_steps": [
+            590,
+            1235,
+            1911,
+            2472
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.8571428571428571,
+            0.9230769230769231
+        ]
+    },
+    {
+        "method": "gfa_mcts_h",
+        "seed": 6,
+        "total_env_steps": 2711,
+        "final_success_rate": 100.0,
+        "final_spl": 0.6666666666666669,
+        "steps_to_80": 2017,
+        "auc_success": 39.72703799336038,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "total_backbone_evals": 325320,
+        "median_latency_ms": 57.131050001771655,
+        "p95_latency_ms": 63.66518000213545,
+        "wall_clock_sec": 248.8115500999993,
+        "curve_steps": [
+            488,
+            1251,
+            2017,
+            2711
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.75,
+            0.6666666666666665
+        ]
+    },
+    {
+        "method": "gfa_mcts_h",
+        "seed": 7,
+        "total_env_steps": 2776,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "steps_to_80": 3201,
+        "auc_success": 0.0,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "total_backbone_evals": 333120,
+        "median_latency_ms": 33.99485000045388,
+        "p95_latency_ms": 48.16881000442656,
+        "wall_clock_sec": 265.42099289999896,
+        "curve_steps": [
+            597,
+            1335,
+            2124,
+            2776
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ]
+    },
+    {
+        "method": "gfa_mcts_h",
+        "seed": 8,
+        "total_env_steps": 2672,
+        "final_success_rate": 100.0,
+        "final_spl": 1.0,
+        "steps_to_80": 2143,
+        "auc_success": 33.85104790419162,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "total_backbone_evals": 320640,
+        "median_latency_ms": 31.75980000378331,
+        "p95_latency_ms": 39.364660002320306,
+        "wall_clock_sec": 242.34151700000075,
+        "curve_steps": [
+            609,
+            1392,
+            2143,
+            2672
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.7058823529411764,
+            1.0
+        ]
+    },
+    {
+        "method": "gfa_mcts_h",
+        "seed": 9,
+        "total_env_steps": 2730,
+        "final_success_rate": 100.0,
+        "final_spl": 0.8571428571428572,
+        "steps_to_80": 2730,
+        "auc_success": 12.051282051282051,
+        "collisions_per_1k_steps": 0.0,
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 8,
+        "backbone_inputs_per_decision": 128,
+        "total_backbone_evals": 327600,
+        "median_latency_ms": 30.611999998654937,
+        "p95_latency_ms": 43.615649999992456,
+        "wall_clock_sec": 182.66954789999727,
+        "curve_steps": [
+            570,
+            1310,
+            2072,
+            2730
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.8571428571428571
+        ]
+    },
+    {
+        "method": "oc_mcts_h",
+        "seed": 0,
+        "total_env_steps": 2563,
+        "final_success_rate": 100.0,
+        "final_spl": 0.8571428571428572,
+        "auc_success": 35.07608271556769,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 38445,
+        "median_latency_ms": 21.26084999872546,
+        "p95_latency_ms": 26.084264999008152,
+        "wall_clock_sec": 106.5278389999985,
+        "curve_steps": [
+            580,
+            1330,
+            1998,
+            2563
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            1.0,
+            0.8571428571428571
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 1998
+    },
+    {
+        "method": "oc_mcts_h",
+        "seed": 1,
+        "total_env_steps": 2578,
+        "final_success_rate": 100.0,
+        "final_spl": 0.8000000000000003,
+        "auc_success": 36.48176881303336,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 38670,
+        "median_latency_ms": 21.168749999560532,
+        "p95_latency_ms": 26.179855000009407,
+        "wall_clock_sec": 111.44895280000128,
+        "curve_steps": [
+            525,
+            1265,
+            2010,
+            2578
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.8000000000000002,
+            0.8000000000000002
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 2010
+    },
+    {
+        "method": "oc_mcts_h",
+        "seed": 2,
+        "total_env_steps": 2475,
+        "final_success_rate": 100.0,
+        "final_spl": 1.0,
+        "auc_success": 35.01010101010101,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 37125,
+        "median_latency_ms": 21.17614999951911,
+        "p95_latency_ms": 31.102360001386852,
+        "wall_clock_sec": 103.60888300000079,
+        "curve_steps": [
+            533,
+            1279,
+            1938,
+            2475
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 1938
+    },
+    {
+        "method": "oc_mcts_h",
+        "seed": 3,
+        "total_env_steps": 2654,
+        "final_success_rate": 100.0,
+        "final_spl": 1.0,
+        "auc_success": 11.24717407686511,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 39810,
+        "median_latency_ms": 21.506250001039007,
+        "p95_latency_ms": 28.431919998911326,
+        "wall_clock_sec": 124.68741249999948,
+        "curve_steps": [
+            584,
+            1343,
+            2057,
+            2654
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 2654
+    },
+    {
+        "method": "oc_mcts_h",
+        "seed": 4,
+        "total_env_steps": 2485,
+        "final_success_rate": 100.0,
+        "final_spl": 0.8000000000000003,
+        "auc_success": 10.663983903420522,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 37275,
+        "median_latency_ms": 21.633299998939037,
+        "p95_latency_ms": 29.82124499903875,
+        "wall_clock_sec": 121.8485827000004,
+        "curve_steps": [
+            558,
+            1297,
+            1955,
+            2485
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.8000000000000002
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 2485
+    },
+    {
+        "method": "oc_mcts_h",
+        "seed": 5,
+        "total_env_steps": 2714,
+        "final_success_rate": 100.0,
+        "final_spl": 0.9230769230769231,
+        "auc_success": 11.145910095799557,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 40710,
+        "median_latency_ms": 21.672149998266832,
+        "p95_latency_ms": 28.239599998778427,
+        "wall_clock_sec": 127.80106269999669,
+        "curve_steps": [
+            577,
+            1358,
+            2109,
+            2714
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.9230769230769231
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 2714
+    },
+    {
+        "method": "oc_mcts_h",
+        "seed": 6,
+        "total_env_steps": 2498,
+        "final_success_rate": 100.0,
+        "final_spl": 1.0,
+        "auc_success": 10.428342674139312,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 37470,
+        "median_latency_ms": 21.593550001853146,
+        "p95_latency_ms": 27.413069998146966,
+        "wall_clock_sec": 120.31238699999813,
+        "curve_steps": [
+            495,
+            1225,
+            1977,
+            2498
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 2498
+    },
+    {
+        "method": "oc_mcts_h",
+        "seed": 7,
+        "total_env_steps": 2397,
+        "final_success_rate": 100.0,
+        "final_spl": 0.8571428571428572,
+        "auc_success": 11.201501877346683,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 35955,
+        "median_latency_ms": 20.11029999994207,
+        "p95_latency_ms": 31.425865000528564,
+        "wall_clock_sec": 119.42189639999924,
+        "curve_steps": [
+            472,
+            1193,
+            1860,
+            2397
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            0.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            0.0,
+            0.8571428571428571
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 2397
+    },
+    {
+        "method": "oc_mcts_h",
+        "seed": 8,
+        "total_env_steps": 2481,
+        "final_success_rate": 0.0,
+        "final_spl": 0.0,
+        "auc_success": 23.31721080209593,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 37215,
+        "median_latency_ms": 21.883100000195554,
+        "p95_latency_ms": 29.477225000482576,
+        "wall_clock_sec": 119.84432679999736,
+        "curve_steps": [
+            550,
+            1324,
+            1981,
+            2481
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            0.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 1981
+    },
+    {
+        "method": "oc_mcts_h",
+        "seed": 9,
+        "total_env_steps": 2588,
+        "final_success_rate": 100.0,
+        "final_spl": 1.0,
+        "auc_success": 36.93972179289026,
+        "collisions_per_1k_steps": 0.0,
+        "total_backbone_evals": 38820,
+        "median_latency_ms": 19.04409999951895,
+        "p95_latency_ms": 27.798095002435733,
+        "wall_clock_sec": 108.3356978999982,
+        "curve_steps": [
+            562,
+            1271,
+            1993,
+            2588
+        ],
+        "curve_success": [
+            0.0,
+            0.0,
+            100.0,
+            100.0
+        ],
+        "curve_spl": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+        ],
+        "neural_evals_per_decision": 16,
+        "backbone_inputs_per_state": 1,
+        "backbone_inputs_per_decision": 16,
+        "steps_to_80": 1993
+    }
+]

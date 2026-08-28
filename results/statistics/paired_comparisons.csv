@@ -1,0 +1,26 @@
+comparison,method_a,method_b,metric,mean_diff,ci95_low,ci95_high,wilcoxon_p,n
+OC-MCTS-H vs GFA-MCTS-H,oc_mcts_h,gfa_mcts_h,Success (%),+0.0000,-30.0000,+30.0000,1.0000,10
+OC-MCTS-H vs GFA-MCTS-H,oc_mcts_h,gfa_mcts_h,SPL,+0.1019,-0.1971,+0.3550,0.2031,10
+OC-MCTS-H vs GFA-MCTS-H,oc_mcts_h,gfa_mcts_h,AUC,-6.3064,-16.4627,+3.9642,0.1934,10
+OC-MCTS-H vs GFA-MCTS-H,oc_mcts_h,gfa_mcts_h,Steps-to-80%,-19.5000,-314.6050,+278.2050,0.8457,10
+OC-MCTS-H vs GFA-MCTS-H,oc_mcts_h,gfa_mcts_h,Median Latency (ms),-17.3318,-22.8106,-12.7264,0.0020,10
+OC-MCTS-H vs CNN-MCTS-H,oc_mcts_h,cnn_mcts_h,Success (%),+0.0000,-30.0000,+30.0000,1.0000,10
+OC-MCTS-H vs CNN-MCTS-H,oc_mcts_h,cnn_mcts_h,SPL,+0.1637,-0.1261,+0.4087,0.1523,10
+OC-MCTS-H vs CNN-MCTS-H,oc_mcts_h,cnn_mcts_h,AUC,-42.8294,-56.0891,-27.2671,0.0039,10
+OC-MCTS-H vs CNN-MCTS-H,oc_mcts_h,cnn_mcts_h,Steps-to-80%,+1683.4000,+1417.0900,+1912.5125,0.0020,10
+OC-MCTS-H vs CNN-MCTS-H,oc_mcts_h,cnn_mcts_h,Median Latency (ms),+2.0816,-0.8603,+4.6238,0.1602,10
+OC-MCTS-H vs OC-MCTS (Curriculum Effect),oc_mcts_h,oc_mcts,Success (%),+90.0000,+70.0000,+100.0000,0.0039,10
+OC-MCTS-H vs OC-MCTS (Curriculum Effect),oc_mcts_h,oc_mcts,SPL,+0.8237,+0.6229,+0.9514,0.0039,10
+OC-MCTS-H vs OC-MCTS (Curriculum Effect),oc_mcts_h,oc_mcts,AUC,+22.1512,+15.5201,+29.5661,0.0020,10
+OC-MCTS-H vs OC-MCTS (Curriculum Effect),oc_mcts_h,oc_mcts,Steps-to-80%,-934.2000,-1111.7025,-750.1000,0.0020,10
+OC-MCTS-H vs OC-MCTS (Curriculum Effect),oc_mcts_h,oc_mcts,Median Latency (ms),-2.3634,-3.0296,-1.6398,0.0020,10
+GFA-MCTS-H vs GFA-MCTS (Curriculum Effect),gfa_mcts_h,gfa_mcts,Success (%),+90.0000,+70.0000,+100.0000,0.0039,10
+GFA-MCTS-H vs GFA-MCTS (Curriculum Effect),gfa_mcts_h,gfa_mcts,SPL,+0.7218,+0.5340,+0.8615,0.0039,10
+GFA-MCTS-H vs GFA-MCTS (Curriculum Effect),gfa_mcts_h,gfa_mcts,AUC,+28.4576,+19.3378,+36.2620,0.0039,10
+GFA-MCTS-H vs GFA-MCTS (Curriculum Effect),gfa_mcts_h,gfa_mcts,Steps-to-80%,-914.7000,-1154.2050,-634.1950,0.0039,10
+GFA-MCTS-H vs GFA-MCTS (Curriculum Effect),gfa_mcts_h,gfa_mcts,Median Latency (ms),-4.0196,-11.3181,+3.1466,0.4316,10
+CNN-MCTS-H vs CNN-MCTS (Curriculum Effect),cnn_mcts_h,cnn_mcts,Success (%),+30.0000,-10.0000,+70.0000,0.3750,10
+CNN-MCTS-H vs CNN-MCTS (Curriculum Effect),cnn_mcts_h,cnn_mcts,SPL,+0.2688,-0.0427,+0.5766,0.1602,10
+CNN-MCTS-H vs CNN-MCTS (Curriculum Effect),cnn_mcts_h,cnn_mcts,AUC,+15.2524,-2.7867,+32.9477,0.0645,10
+CNN-MCTS-H vs CNN-MCTS (Curriculum Effect),cnn_mcts_h,cnn_mcts,Steps-to-80%,-1006.3000,-1508.4075,-572.9975,0.0020,10
+CNN-MCTS-H vs CNN-MCTS (Curriculum Effect),cnn_mcts_h,cnn_mcts,Median Latency (ms),+3.1277,+0.6881,+5.8020,0.0098,10

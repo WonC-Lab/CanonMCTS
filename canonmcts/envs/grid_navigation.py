@@ -13,6 +13,7 @@ class GridNavigationEnv:
     def __init__(self, size=13, obstacles=None):
         self.size = size
         self.action_vectors = ACTION_VECTORS
+        self.action_space_dim = NUM_ACTIONS
         self.start = (1, 1)
         self.goal = (size - 2, size - 2)
         

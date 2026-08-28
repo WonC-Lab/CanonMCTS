@@ -1,0 +1,302 @@
+{
+    "oc_mcts_h_vs_gfa_mcts_h": {
+        "label": "OC-MCTS-H vs GFA-MCTS-H",
+        "metrics": {
+            "final_success_rate": {
+                "metric_name": "Success (%)",
+                "mean_diff": 0.0,
+                "ci_95": [
+                    -30.0,
+                    30.0
+                ],
+                "wilcoxon_stat": 1.5,
+                "wilcoxon_pval": 1.0,
+                "sample_size": 10
+            },
+            "final_spl": {
+                "metric_name": "SPL",
+                "mean_diff": 0.10191536533641794,
+                "ci_95": [
+                    -0.19707116348563722,
+                    0.35501754385964907
+                ],
+                "wilcoxon_stat": 11.0,
+                "wilcoxon_pval": 0.203125,
+                "sample_size": 10
+            },
+            "auc_success": {
+                "metric_name": "AUC",
+                "mean_diff": -6.306411944938283,
+                "ci_95": [
+                    -16.462651546273122,
+                    3.9641827190029266
+                ],
+                "wilcoxon_stat": 14.0,
+                "wilcoxon_pval": 0.193359375,
+                "sample_size": 10
+            },
+            "steps_to_80": {
+                "metric_name": "Steps-to-80%",
+                "mean_diff": -19.5,
+                "ci_95": [
+                    -314.605,
+                    278.2049999999999
+                ],
+                "wilcoxon_stat": 25.0,
+                "wilcoxon_pval": 0.845703125,
+                "sample_size": 10
+            },
+            "median_latency_ms": {
+                "metric_name": "Median Latency (ms)",
+                "mean_diff": -17.331755000486737,
+                "ci_95": [
+                    -22.81064487614003,
+                    -12.726413124132705
+                ],
+                "wilcoxon_stat": 0.0,
+                "wilcoxon_pval": 0.001953125,
+                "sample_size": 10
+            }
+        }
+    },
+    "oc_mcts_h_vs_cnn_mcts_h": {
+        "label": "OC-MCTS-H vs CNN-MCTS-H",
+        "metrics": {
+            "final_success_rate": {
+                "metric_name": "Success (%)",
+                "mean_diff": 0.0,
+                "ci_95": [
+                    -30.0,
+                    30.0
+                ],
+                "wilcoxon_stat": 1.5,
+                "wilcoxon_pval": 1.0,
+                "sample_size": 10
+            },
+            "final_spl": {
+                "metric_name": "SPL",
+                "mean_diff": 0.1637141805562859,
+                "ci_95": [
+                    -0.1260614911404385,
+                    0.4086713286713287
+                ],
+                "wilcoxon_stat": 13.0,
+                "wilcoxon_pval": 0.15234375,
+                "sample_size": 10
+            },
+            "auc_success": {
+                "metric_name": "AUC",
+                "mean_diff": -42.82940985878152,
+                "ci_95": [
+                    -56.08905306002792,
+                    -27.26707893727341
+                ],
+                "wilcoxon_stat": 1.0,
+                "wilcoxon_pval": 0.00390625,
+                "sample_size": 10
+            },
+            "steps_to_80": {
+                "metric_name": "Steps-to-80%",
+                "mean_diff": 1683.4,
+                "ci_95": [
+                    1417.09,
+                    1912.5124999999998
+                ],
+                "wilcoxon_stat": 0.0,
+                "wilcoxon_pval": 0.001953125,
+                "sample_size": 10
+            },
+            "median_latency_ms": {
+                "metric_name": "Median Latency (ms)",
+                "mean_diff": 2.0816299998841714,
+                "ci_95": [
+                    -0.8602841258425541,
+                    4.623825874032263
+                ],
+                "wilcoxon_stat": 13.0,
+                "wilcoxon_pval": 0.16015625,
+                "sample_size": 10
+            }
+        }
+    },
+    "oc_mcts_h_vs_oc_mcts": {
+        "label": "OC-MCTS-H vs OC-MCTS (Curriculum Effect)",
+        "metrics": {
+            "final_success_rate": {
+                "metric_name": "Success (%)",
+                "mean_diff": 90.0,
+                "ci_95": [
+                    70.0,
+                    100.0
+                ],
+                "wilcoxon_stat": 0.0,
+                "wilcoxon_pval": 0.00390625,
+                "sample_size": 10
+            },
+            "final_spl": {
+                "metric_name": "SPL",
+                "mean_diff": 0.8237362637362639,
+                "ci_95": [
+                    0.622857142857143,
+                    0.9514285714285716
+                ],
+                "wilcoxon_stat": 0.0,
+                "wilcoxon_pval": 0.00390625,
+                "sample_size": 10
+            },
+            "auc_success": {
+                "metric_name": "AUC",
+                "mean_diff": 22.151179776125943,
+                "ci_95": [
+                    15.520138549265132,
+                    29.56610242336824
+                ],
+                "wilcoxon_stat": 0.0,
+                "wilcoxon_pval": 0.001953125,
+                "sample_size": 10
+            },
+            "steps_to_80": {
+                "metric_name": "Steps-to-80%",
+                "mean_diff": -934.2,
+                "ci_95": [
+                    -1111.7025,
+                    -750.1
+                ],
+                "wilcoxon_stat": 0.0,
+                "wilcoxon_pval": 0.001953125,
+                "sample_size": 10
+            },
+            "median_latency_ms": {
+                "metric_name": "Median Latency (ms)",
+                "mean_diff": -2.363415000218083,
+                "ci_95": [
+                    -3.0296411249810262,
+                    -1.6397749996031052
+                ],
+                "wilcoxon_stat": 0.0,
+                "wilcoxon_pval": 0.001953125,
+                "sample_size": 10
+            }
+        }
+    },
+    "gfa_mcts_h_vs_gfa_mcts": {
+        "label": "GFA-MCTS-H vs GFA-MCTS (Curriculum Effect)",
+        "metrics": {
+            "final_success_rate": {
+                "metric_name": "Success (%)",
+                "mean_diff": 90.0,
+                "ci_95": [
+                    70.0,
+                    100.0
+                ],
+                "wilcoxon_stat": 0.0,
+                "wilcoxon_pval": 0.00390625,
+                "sample_size": 10
+            },
+            "final_spl": {
+                "metric_name": "SPL",
+                "mean_diff": 0.7218208983998459,
+                "ci_95": [
+                    0.533967418546366,
+                    0.861540293040293
+                ],
+                "wilcoxon_stat": 0.0,
+                "wilcoxon_pval": 0.00390625,
+                "sample_size": 10
+            },
+            "auc_success": {
+                "metric_name": "AUC",
+                "mean_diff": 28.457591721064222,
+                "ci_95": [
+                    19.337756975601934,
+                    36.26199547387646
+                ],
+                "wilcoxon_stat": 0.0,
+                "wilcoxon_pval": 0.00390625,
+                "sample_size": 10
+            },
+            "steps_to_80": {
+                "metric_name": "Steps-to-80%",
+                "mean_diff": -914.7,
+                "ci_95": [
+                    -1154.2050000000002,
+                    -634.1950000000002
+                ],
+                "wilcoxon_stat": 0.0,
+                "wilcoxon_pval": 0.00390625,
+                "sample_size": 10
+            },
+            "median_latency_ms": {
+                "metric_name": "Median Latency (ms)",
+                "mean_diff": -4.01958999937051,
+                "ci_95": [
+                    -11.318051000362175,
+                    3.1465890014715105
+                ],
+                "wilcoxon_stat": 19.0,
+                "wilcoxon_pval": 0.431640625,
+                "sample_size": 10
+            }
+        }
+    },
+    "cnn_mcts_h_vs_cnn_mcts": {
+        "label": "CNN-MCTS-H vs CNN-MCTS (Curriculum Effect)",
+        "metrics": {
+            "final_success_rate": {
+                "metric_name": "Success (%)",
+                "mean_diff": 30.0,
+                "ci_95": [
+                    -10.0,
+                    70.0
+                ],
+                "wilcoxon_stat": 3.0,
+                "wilcoxon_pval": 0.375,
+                "sample_size": 10
+            },
+            "final_spl": {
+                "metric_name": "SPL",
+                "mean_diff": 0.26879892037786773,
+                "ci_95": [
+                    -0.04267862838915467,
+                    0.576580971659919
+                ],
+                "wilcoxon_stat": 10.0,
+                "wilcoxon_pval": 0.16015625,
+                "sample_size": 10
+            },
+            "auc_success": {
+                "metric_name": "AUC",
+                "mean_diff": 15.252442149255524,
+                "ci_95": [
+                    -2.7866851356501945,
+                    32.94770506824491
+                ],
+                "wilcoxon_stat": 9.0,
+                "wilcoxon_pval": 0.064453125,
+                "sample_size": 10
+            },
+            "steps_to_80": {
+                "metric_name": "Steps-to-80%",
+                "mean_diff": -1006.3,
+                "ci_95": [
+                    -1508.4075,
+                    -572.9975000000001
+                ],
+                "wilcoxon_stat": 0.0,
+                "wilcoxon_pval": 0.001953125,
+                "sample_size": 10
+            },
+            "median_latency_ms": {
+                "metric_name": "Median Latency (ms)",
+                "mean_diff": 3.1276849997084355,
+                "ci_95": [
+                    0.6881193749040904,
+                    5.801972499925796
+                ],
+                "wilcoxon_stat": 3.0,
+                "wilcoxon_pval": 0.009765625,
+                "sample_size": 10
+            }
+        }
+    }
+}
